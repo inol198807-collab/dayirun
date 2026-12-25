@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website"><meta property="og:url" content="https://dayirun.co.kr/"><meta property="og:site_name" content="데이런"><meta property="og:title" content="데이런 DAYIRUN"><meta property="og:description" content="영상, 웹서비스, 광고. 하나의 팀이 만듭니다"><meta property="og:image" content="https://dayirun.co.kr/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <title>데이런 | 영상 제작, 마케팅, 웹서비스, 워크샵</title>
 <meta name="description" content="데이런은 영상 제작, 배우, 마케팅, 웹서비스, E러닝, 오프라인 워크샵을 한 팀으로 진행합니다.">
 <style>
@@ -118,6 +119,8 @@ main>#film{clip-path:none!important;margin-top:0!important}main>#film::before{di
 .el.nine>div:first-child{grid-column:span 2;grid-row:span 2}.el.nine>div:first-child{position:relative;align-self:stretch;aspect-ratio:auto;height:auto}.el.nine>div:first-child>*{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}@media(max-width:760px){.el.nine>div:first-child{aspect-ratio:16/9}}#main li{position:relative}#main li.fr{background:#ffcf5c;color:#10201e}#main li.fr em,#main li.fr span{color:#10201e}#main li i{font-style:normal;font-weight:700;font-size:18px;background:#10201e;color:#ffcf5c;padding:5px 14px;display:inline-block;margin-bottom:10px}#main li.fr b{display:block}#main .all+.won{margin-top:0}#main .all{display:block;margin-top:34px;font-size:clamp(22px,2vw,30px);font-weight:700;margin-bottom:4px}#sg{grid-template-columns:1fr 1fr;gap:clamp(28px,3vw,48px) clamp(16px,2vw,32px)}#sg video,#sg img{width:100%;height:100%;object-fit:cover;display:block}#sg .b{box-shadow:0 18px 44px rgba(16,32,30,.16)}#sg .cap{margin-top:16px;font-weight:700}@media(max-width:760px){#sg{grid-template-columns:1fr}}
 #learn .aip{max-width:none;background:#3a62d8;color:#fff;padding:clamp(22px,2.4vw,34px) clamp(22px,2.8vw,40px);margin:0 0 clamp(16px,1.5vw,22px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 28px}#learn .aip b{font-size:clamp(23px,2.35vw,34px);letter-spacing:-.04em;line-height:1.3}#learn .aip span{font-size:20px}
 #main .adj{font-size:20px;line-height:1.55;font-weight:600;color:#fff;margin:14px 0 26px}@media(max-width:760px){#main .adj{font-size:17px;margin:10px 0 22px}}
+@media(max-width:860px){#film .dir .f[style*='--c:2']{order:1}#film .dir .f[style*='--c:4;--r:1.3']{order:2}}
+#workshop .bgv::after{background:rgba(8,30,28,.64)}@media(max-width:860px){#workshop{min-height:0;padding-top:0;background:#123f3a}#workshop .bgv{position:relative;inset:auto;width:100vw;margin-left:calc(50% - 50vw);aspect-ratio:1/.86;overflow:hidden}#workshop .bgv::after{display:none}#workshop .bgv video{display:none}#workshop .bgv img{display:block!important;width:100%;height:100%;object-fit:cover;object-position:60% 40%}#workshop .wp>div:has(img[src*=w_2]){display:none}#workshop .wp>div:first-child{grid-column:1/-1}#workshop .bgv+div{padding-top:36px}}
 /* 워크샵 */
 .ws{min-height:100svh;color:var(--white);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#222}
 .ws .bgv{position:absolute;inset:0}.ws .bgv::after{content:"";position:absolute;inset:0;background:rgba(8,30,28,.76)}
@@ -270,7 +273,7 @@ footer div:last-child{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:36px;f
 </section>
 
 <section class="ws" id="workshop">
-  <div class="bgv" aria-hidden="true"><video data-v src="assets/workshop.mp4" muted loop playsinline></video></div>
+  <div class="bgv" aria-hidden="true"><video data-v src="assets/workshop.mp4" muted loop playsinline></video><img src="assets/w_2.webp" alt="" loading="lazy" style="display:none"></div>
   <div><svg class="pic r" viewBox="0 0 120 120" aria-hidden="true"><g class="d"><circle cx="24" cy="42" r="14"/><circle cx="96" cy="42" r="14"/><path d="M2 104V84a22 22 0 0 1 44 0v20zM74 104V84a22 22 0 0 1 44 0v20z"/></g><g class="k"><circle cx="60" cy="30" r="23"/><path d="M27 116V86a33 33 0 0 1 66 0v30z"/></g><g class="a"><circle cx="60" cy="30" r="18"/><path d="M32 112V86a28 28 0 0 1 56 0v26z"/></g></svg><h2 class="r">오프라인<br>워크샵</h2>
     <div class="wg r"><p>기업, 기관, 학교로 찾아갑니다. 참여하는 분들과 장소에 맞춰 프로그램을 짜고 진행합니다.</p>
       <p><b>진행</b>강사 섭외부터 준비물, 당일 운영까지 맡습니다.</p>
